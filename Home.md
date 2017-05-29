@@ -19,5 +19,5 @@ L'utilisation de la macro nécessite l'installation des logiciels suivants :
 
 # Téléchargement d'EXCELplorer
 
-La code VBA est 
+La code VBA est intégralement disponible dans le document .vba du repository. Pour l'utiliser, il faut coller ce code dans un module VBA. le document .xlsm contient le code d'EXCELplorer ainsi qu'une interface graphique pour l'exécuter.
 
