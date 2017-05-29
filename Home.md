@@ -17,5 +17,7 @@ L'utilisation de la macro nécessite l'installation des logiciels suivants :
 * Excel
 * Powerpoint
 
+# Téléchargement d'EXCELplorer
 
+La code VBA est 
 
