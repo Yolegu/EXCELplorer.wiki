@@ -32,3 +32,7 @@ A partir de ce moment, la macro génère les graphiques de la manière suivante 
 * les graphiques sont copiés un à un dans un nouveau document Powerpoint. Le document Powerpoint créer contient une unique slide contenant un unique graphique. Chaque document Powerpoint est momentanément sauvegardé dans le répertoire contenant le fichier Word sélectionné au préalable. C'est à cette étape du processus que les indices et exposants sont traités.
 * chaque graphique Powerpoint créé est ensuite copié dans le document Word spécifié à la première étape de l'exécution de la macro. Le graphique Excel est inséré dans un OLE "Diapositive Microsoft Powerpoint". Le dernier graphique inséré est placé en tête du document.
 * les graphiques générés avec Excel ainsi que les fichiers Powerpoint temporaires sont finalement supprimés. Au final, seul le document Word sélectionné par l'utilisateur à été modifié.
+
+# Redimensionnement des graphiques dans Word
+
+# Édition des graphiques dans Word
